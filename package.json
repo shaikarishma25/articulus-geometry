@@ -1,0 +1,7 @@
+{
+  "name": "articulus",
+  "private": true,
+  "dependencies": {
+    "@ryoppippi/zig-win32-x64": "0.13.0"
+  }
+}

@@ -1,0 +1,5 @@
+<Project DefaultTargets="Test" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Target Name="Test">
+    <Exec Command="build.cmd test" />
+  </Target>
+</Project>
